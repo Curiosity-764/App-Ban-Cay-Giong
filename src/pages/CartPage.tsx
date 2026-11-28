@@ -1,9 +1,10 @@
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useAppDispatch, useAppSelector } from '../features/hooks';
 import { clearCart, removeFromCart, updateQuantity } from '../features/cart/cartSlice';
 
 export default function CartPage() {
     const dispatch = useAppDispatch();
+    const navigate = useNavigate();
     const cartItems = useAppSelector((state) => state.cart.items);
 
     const subtotal = cartItems.reduce((sum, item) => sum + item.price * item.quantity, 0);
@@ -70,6 +71,7 @@ export default function CartPage() {
                                             <button 
                                                 className="btn btn-outline-secondary"
                                                 onClick={() => dispatch(updateQuantity({ id: product.id, quantity: product.quantity + 1 }))}
+                                                disabled={product.quantity >= product.stock}
                                             >
                                                 +
                                             </button>
@@ -111,11 +113,10 @@ export default function CartPage() {
                                 </strong>
                             </div>
                             
-                            {/* Fixed Button Block */}
-                            <button 
-                                className="btn btn-success w-100 mb-3 py-3 fw-bold" 
+                            <button
+                                className="btn btn-success w-100 mb-3 py-3 fw-bold"
                                 style={{ backgroundColor: '#2d5016' }}
-                                onClick={() => alert('Đặt hàng thành công!')}
+                                onClick={() => navigate('/checkout')}
                             >
                                 Thanh toán
                             </button>
