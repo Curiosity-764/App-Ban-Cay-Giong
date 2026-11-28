@@ -111,14 +111,12 @@ export default function CartPage() {
                                 </strong>
                             </div>
                             
+                          
                             <button 
                                 className="btn btn-success w-100 mb-3 py-3 fw-bold" 
                                 style={{ backgroundColor: '#2d5016' }}
                                 onClick={() => alert('Đặt hàng thành công!')}
                             >
-                                Thanh toán
-                            </button>
-                            
                             <button 
                                 className="btn btn-outline-danger w-100"
                                 onClick={() => dispatch(clearCart())}
