@@ -5,9 +5,7 @@ import AboutPage from "./pages/AboutPage.tsx";
 import ProductDetail from "./pages/ProductDetail.tsx";
 import WishlistPage from "./pages/WishlistPage.tsx";
 import CartPage from "./pages/CartPage.tsx";
-import {useCart} from "./features/hooks"
-import CheckoutPage from './pages/CheckoutPage.tsx';
-import VideoPage from './pages/VideoPage';
+import {useCart} from "./features/hooks" 
 
 export default function App() {
   useCart()
@@ -17,14 +15,12 @@ export default function App() {
         <Routes>
          
           <Route path="/" element={<HomePageProduct />} />
-          <Route path="/checkout" element={<CheckoutPage />} />
+          
           <Route path="/gioi-thieu" element={<AboutPage />} />
           <Route path="/san-pham" element={<HomePageProduct />} />
           <Route path="/wishlist" element={<WishlistPage />} />
           <Route path="/product/:id" element={<ProductDetail />} />
-          <Route path="/video" element={<VideoPage />} />
           <Route path="/cart" element={<CartPage />} />
-
           <Route
             path="*"
             element={<div className="container py-5">Không tìm thấy trang.</div>}
