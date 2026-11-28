@@ -1,13 +1,17 @@
-import { Link, useNavigate } from 'react-router-dom';
 import { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 
 export default function Register() {
     const navigate = useNavigate();
+    const [name, setName] = useState('');
+    const [email, setEmail] = useState('');
+    const [password, setPassword] = useState('');
     const [success, setSuccess] = useState(false);
 
     const handleRegister = (e: React.FormEvent) => {
         e.preventDefault();
         setSuccess(true);
+        
         setTimeout(() => {
             navigate('/login');
         }, 1500);
@@ -26,24 +30,48 @@ export default function Register() {
             <form onSubmit={handleRegister}>
                 <div className="mb-3">
                     <label className="form-label">Họ và Tên</label>
-                    <input type="text" className="form-control" placeholder="Nguyễn Văn A" required disabled={success} />
+                    <input 
+                        type="text" 
+                        className="form-control"
+                        placeholder="Nguyễn Văn A"
+                        value={name}
+                        onChange={(e) => setName(e.target.value)}
+                        required
+                        disabled={success}
+                    />
                 </div>
 
                 <div className="mb-3">
                     <label className="form-label">Email</label>
-                    <input type="email" className="form-control" placeholder="email@example.com" required disabled={success} />
+                    <input 
+                        type="email" 
+                        className="form-control"
+                        placeholder="email@example.com"
+                        value={email}
+                        onChange={(e) => setEmail(e.target.value)}
+                        required
+                        disabled={success}
+                    />
                 </div>
 
                 <div className="mb-4">
                     <label className="form-label">Mật khẩu</label>
-                    <input type="password" className="form-control" placeholder="Nhập mật khẩu" required disabled={success} />
+                    <input 
+                        type="password" 
+                        className="form-control"
+                        placeholder="Nhập mật khẩu"
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
+                        required
+                        disabled={success}
+                    />
                 </div>
 
                 <button type="submit" className="btn btn-success w-100 fw-bold" disabled={success}>
                     Đăng Ký
                 </button>
             </form>
-            
+
             <div className="text-center mt-4">
                 <small className="text-muted">
                     Đã có tài khoản? <Link to="/login" className="text-success text-decoration-none fw-bold">Đăng nhập ngay</Link>
