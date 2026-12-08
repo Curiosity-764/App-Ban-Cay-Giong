@@ -5,7 +5,7 @@ import AboutPage from "./pages/AboutPage.tsx";
 import ProductDetail from "./pages/ProductDetail.tsx";
 import WishlistPage from "./pages/WishlistPage.tsx";
 import CartPage from "./pages/CartPage.tsx";
-import {useCart} from "./features/hooks"
+
 import CheckoutPage from './pages/CheckoutPage.tsx';
 import VideoPage from './pages/VideoPage';
 import Login from './pages/Login';
@@ -13,7 +13,6 @@ import Register from './pages/Register';
 import BlogPage from './pages/BlogPage';
 
 export default function App() {
-  useCart()
   return (
     <BrowserRouter>
       <Layout>

@@ -1,4 +1,5 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
+import axios from 'axios';
 
 export interface Post {
     id: string;
@@ -8,32 +9,16 @@ export interface Post {
     date: string;
 }
 
-const initialPosts: Post[] = [
-    {
-        id: '1',
-        title: 'Cách chăm sóc hoa hồng mùa nắng',
-        content: 'Hoa hồng cần rất nhiều nước vào mùa nắng...',
-        author: 'Admin',
-        date: '2026-11-28'
-    },
-    {
-        id: '2',
-        title: 'Tại sao lá cây bị vàng?',
-        content: 'Có rất nhiều nguyên nhân khiến lá cây bị vàng...',
-        author: 'Admin',
-        date: '2026-11-27'
-    }
-];
+const API_URL = 'https://6b12b05d346a7b14ea754dd3.mockapi.io/posts';
 
 export const fetchPosts = createAsyncThunk('blog/fetchPosts', async () => {
-    await new Promise(resolve => setTimeout(resolve, 500));
-    return initialPosts;
+    const response = await axios.get<Post[]>(API_URL);
+    return response.data;
 });
 
 export const addNewPost = createAsyncThunk('blog/addNewPost', async (postData: Omit<Post, 'id'>) => {
-    await new Promise(resolve => setTimeout(resolve, 500));
-    const newPost = { ...postData, id: Date.now().toString() };
-    return newPost;
+    const response = await axios.post<Post>(API_URL, postData);
+    return response.data;
 });
 
 interface BlogState {
@@ -59,7 +44,7 @@ const blogSlice = createSlice({
             })
             .addCase(fetchPosts.rejected, (state) => { state.status = 'failed'; })
             .addCase(addNewPost.fulfilled, (state, action) => {
-                state.posts.unshift(action.payload);
+                state.posts.unshift(action.payload); 
             });
     },
 });
