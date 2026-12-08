@@ -1,5 +1,6 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
-import { localProduct, type Product } from '../../data/products';
+import axios from 'axios';
+import type { Product } from '../../data/products';
 
 interface ProductsState {
     items: Product[];
@@ -18,8 +19,8 @@ const initialState: ProductsState = {
 };
 
 export const fetchProducts = createAsyncThunk('products/fetch', async () => {
-    await new Promise((resolve) => setTimeout(resolve, 500));
-    return localProduct;
+    const response = await axios.get<Product[]>('http://localhost:3001/products');
+    return response.data;
 });
 
 const productsSlice = createSlice({
