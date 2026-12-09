@@ -760,6 +760,13 @@
       "password": "33521412aA",
       "role": "user",
       "id": "ym7WFWpPu6k"
+    },
+    {
+      "name": "Long",
+      "email": "long59658@gmail.com",
+      "password": "123456asd",
+      "role": "user",
+      "id": "BcNnQOT2acg"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
