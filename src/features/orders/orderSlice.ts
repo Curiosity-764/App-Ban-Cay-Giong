@@ -4,27 +4,19 @@ import { getItem, setItem } from '../../utils/storage';
 
 export interface Order {
     id: string;
+    ownerKey: string;
     createdAt: string;
     status: 'Mới đặt' | 'Đang giao' | 'Hoàn thành';
-    customer: {
-        fullName: string;
-        address: string;
-        phone: string;
-        note: string;
-    };
+    customer: { fullName: string; address: string; phone: string; note: string };
     items: CartItem[];
     subtotal: number;
     shipping: number;
     total: number;
 }
 
-interface OrderState {
-    items: Order[];
-}
+interface OrderState { items: Order[] }
 
-const initialState: OrderState = {
-    items: getItem('orders') || [],
-};
+const initialState: OrderState = { items: getItem('orders') || [] };
 
 const orderSlice = createSlice({
     name: 'orders',
@@ -34,9 +26,9 @@ const orderSlice = createSlice({
             state.items.unshift(action.payload);
             setItem('orders', state.items);
         },
-        clearOrders: (state) => {
-            state.items = [];
-            setItem('orders', []);
+        clearOrders: (state, action: PayloadAction<string>) => {
+            state.items = state.items.filter((order) => order.ownerKey !== action.payload);
+            setItem('orders', state.items);
         },
     },
 });
