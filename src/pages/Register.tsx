@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import axios from 'axios';
 
 export default function Register() {
     const navigate = useNavigate();
@@ -7,20 +8,35 @@ export default function Register() {
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [success, setSuccess] = useState(false);
+    const [error, setError] = useState('');
 
-    const handleRegister = (e: React.FormEvent) => {
+    const handleRegister = async (e: React.FormEvent) => {
         e.preventDefault();
-        setSuccess(true);
+        setError('');
         
-        setTimeout(() => {
-            navigate('/login');
-        }, 1500);
+        try {
+            await axios.post('http://localhost:3001/users', {
+                name: name,
+                email: email,
+                password: password,
+                role: 'user'
+            });
+
+            setSuccess(true);
+            setTimeout(() => {
+                navigate('/login');
+            }, 1500);
+        } catch (err) {
+            setError('Có lỗi xảy ra trong quá trình đăng ký!');
+        }
     };
 
     return (
         <div className="container py-5" style={{ maxWidth: '400px' }}>
             <h2 className="text-center mb-4">Đăng Ký Tài Khoản</h2>
 
+            {error && <div className="alert alert-danger text-center">{error}</div>}
+            
             {success && (
                 <div className="alert alert-success text-center">
                     Đăng ký thành công! Đang chuyển hướng...
@@ -68,7 +84,7 @@ export default function Register() {
                 </div>
 
                 <button type="submit" className="btn btn-success w-100 fw-bold" disabled={success}>
-                    Đăng Ký
+                    Đăng ký
                 </button>
             </form>
 
