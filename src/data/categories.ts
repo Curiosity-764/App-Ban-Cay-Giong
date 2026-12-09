@@ -1,10 +1,11 @@
 export interface CategoryNode {
     label: string;
     children?: string[];
+    isSaleCategory?: boolean;
 }
 
 export const categories: CategoryNode[] = [
-    { label: 'KHUYẾN MÃI & VOUCHER' },
+    { label: 'KHUYẾN MÃI & VOUCHER',isSaleCategory: true  },
     { label: 'THÁP TRỒNG – TRỤ TRỒNG' },
     { label: 'SỎI TRANG TRÍ' },
     { label: 'HÀNG RÀO NHỰA' },

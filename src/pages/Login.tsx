@@ -1,7 +1,8 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { useAppDispatch } from '../features/hooks';
 import { login } from '../features/user/userSlice';
+import axios from 'axios';
 
 export default function Login() {
     const dispatch = useAppDispatch();
@@ -11,26 +12,34 @@ export default function Login() {
     const [password, setPassword] = useState('');
     const [error, setError] = useState('');
 
-    const handleLogin = (e: React.FormEvent) => {
+    const handleLogin = async (e: React.FormEvent) => {
         e.preventDefault();
         setError('');
 
         if (username === 'admin123' && password === '123') {
             dispatch(login({ username: 'Admin', role: 'admin' }));
             navigate('/'); 
-        } else if (username === 'user123' && password === '123') {
-            dispatch(login({ username: 'User', role: 'user' }));
-            navigate('/'); 
-        } else {
-            setError('Tài khoản hoặc mật khẩu không đúng!');
+            return;
+        }
+
+        try {
+            const response = await axios.get(`http://localhost:3001/users?email=${username}&password=${password}`);
+            
+            if (response.data.length > 0) {
+                const user = response.data[0];
+                dispatch(login({ username: user.name, role: 'user' }));
+                navigate('/'); 
+            } else {
+                setError('Email hoặc mật khẩu không đúng!');
+            }
+        } catch (err) {
+            setError('Lỗi kết nối đến server!');
         }
     };
 
     return (
         <div className="d-flex justify-content-center align-items-center bg-light" style={{ minHeight: '80vh' }}>
-            
             <div className="card border-0 shadow-sm p-4" style={{ width: '400px', height: '450px' }}>
-                
                 <div className="card-body d-flex flex-column justify-content-center">
                     <h3 className="text-center fw-bold mb-4" style={{ color: '#2d5016' }}>Đăng Nhập</h3>
                     
@@ -38,10 +47,10 @@ export default function Login() {
 
                     <form onSubmit={handleLogin} className="d-flex flex-column flex-grow-1 justify-content-center">
                         <div className="mb-3">
-                            <label className="form-label small fw-bold text-muted">Tên đăng nhập</label>
+                            <label className="form-label small fw-bold text-muted">Email (hoặc admin123)</label>
                             <input 
                                 type="text" 
-                                placeholder="admin123 hoặc user123" 
+                                placeholder="Nhập email hoặc admin123" 
                                 value={username} 
                                 onChange={(e) => setUsername(e.target.value)}
                                 className="form-control"
@@ -65,6 +74,12 @@ export default function Login() {
                             Đăng nhập
                         </button>
                     </form>
+
+                    <div className="text-center mt-4">
+                        <small className="text-muted">
+                            Chưa có tài khoản? <Link to="/register" className="text-success text-decoration-none fw-bold">Đăng ký ngay</Link>
+                        </small>
+                    </div>
                 </div>
             </div>
         </div>

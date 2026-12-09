@@ -1,11 +1,10 @@
 {
-  
   "products": [
     {
       "id": "p1",
       "name": "Cây con xà lách các loại",
       "description": "Cây con khỏe, rễ phát triển tốt, trồng được quanh năm. Phù hợp ban công và sân thượng.",
-      "price": 99999 ,
+      "price": 99999,
       "image": "https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?w=600",
       "stock": 200,
       "unit": "chậu",
@@ -753,5 +752,15 @@
       "onSale": true,
       "percentage": 5
     }
-  ]
+  ],
+  "users": [
+    {
+      "name": "Nva",
+      "email": "23130228@st.hcmuaf.edu.vn",
+      "password": "33521412aA",
+      "role": "user",
+      "id": "ym7WFWpPu6k"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
