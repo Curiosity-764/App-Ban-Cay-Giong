@@ -3,8 +3,10 @@ import productsReducer from './products/productsSlice';
 import wishlistReducer from './wishlist/wishlistSlice';
 import cartReducer from './cart/cartSlice';
 import userReducer from './user/userSlice';
-import blogReducer from './blog/blogSlice'; 
+import blogReducer from './blog/blogSlice';
+import orderReducer from './orders/orderSlice.ts';
 import { setItem } from '../utils/storage';
+
 
 export const store = configureStore({
   reducer: {
@@ -13,6 +15,7 @@ export const store = configureStore({
     cart: cartReducer,
     user: userReducer,
     blog: blogReducer,
+    orders: orderReducer,
   },
 });
 
