@@ -3,6 +3,7 @@ import { useNavigate, Link } from 'react-router-dom';
 import { useAppSelector, useAppDispatch } from '../../features/hooks';
 import { logout } from '../../features/user/userSlice';
 import CartDrawer from '../CartDrawer';
+import { getWishlistUserKey } from '../../features/wishlist/wishlistSlice';
 
 export default function Header() {
     const [keyword, setKeyword] = useState('');
@@ -12,8 +13,10 @@ export default function Header() {
     const navigate = useNavigate();
     const dispatch = useAppDispatch();
     const cartItems = useAppSelector((state) => state.cart.items);
-    const wishlistItems = useAppSelector((state) => state.wishlist.items);
-    const totalQuantity = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+    const wishlistUserKey = useAppSelector((state) => getWishlistUserKey(state.user));
+    const wishlistItems = useAppSelector((state) =>
+        wishlistUserKey ? state.wishlist.byUser[wishlistUserKey] ?? [] : []
+    );    const totalQuantity = cartItems.reduce((sum, item) => sum + item.quantity, 0);
 
     function handleSearch(event: React.FormEvent<HTMLFormElement>) {
         event.preventDefault();
