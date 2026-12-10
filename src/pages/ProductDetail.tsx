@@ -2,15 +2,20 @@ import { useState } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { useAppSelector, useAppDispatch } from '../features/hooks';
 import { addToCart } from '../features/cart/cartSlice';
-import { toggleWishlist } from '../features/wishlist/wishlistSlice';
+import { getWishlistUserKey, toggleWishlist } from '../features/wishlist/wishlistSlice';
 
 export default function ProductDetail() {
     const { id } = useParams<{ id: string }>();
     const navigate = useNavigate();
     const dispatch = useAppDispatch();
-    
+
     const product = useAppSelector((state) => state.products.items.find((p) => p.id === id));
-    const wishlistIds = useAppSelector((state) => state.wishlist.items);
+    const user = useAppSelector((state) => state.user);
+    const userKey = getWishlistUserKey(user);
+
+    const wishlistIds = useAppSelector((state) =>
+        userKey ? state.wishlist.byUser[userKey] ?? [] : []
+    );
     const isWishlisted = id ? wishlistIds.includes(id) : false;
 
     const [quantity, setQuantity] = useState(1);
@@ -85,10 +90,14 @@ export default function ProductDetail() {
                         <span className="text-uppercase text-muted fw-bold" style={{ letterSpacing: '1px', fontSize: '0.85rem' }}>
                             {product.category}
                         </span>
-                        <button 
+                        <button
                             className="btn btn-light rounded-circle shadow-sm"
-                            onClick={() => dispatch(toggleWishlist(product.id))}
-                            title={isWishlisted ? "Bỏ yêu thích" : "Thêm vào yêu thích"}
+                            onClick={() => {
+                                if (userKey && product) {
+                                    dispatch(toggleWishlist({ userKey, productId: product.id }));
+                                }
+                            }}
+                            disabled={!userKey}                            title={isWishlisted ? "Bỏ yêu thích" : "Thêm vào yêu thích"}
                         >
                             <svg width="24" height="24" viewBox="0 0 24 24" fill={isWishlisted ? "#d32f2f" : "none"} stroke={isWishlisted ? "#d32f2f" : "currentColor"} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                 <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
