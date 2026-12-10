@@ -11,6 +11,7 @@ import Login from './pages/Login';
 import Register from './pages/Register';
 import BlogPage from './pages/BlogPage';
 import OrderHistoryPage from './pages/OrderHistoryPage';
+import ContactPage from './pages/ContactPage';
 
 export default function App() {
   return (
@@ -27,6 +28,7 @@ export default function App() {
         <Route path="/order-history" element={<OrderHistoryPage />} />
         <Route path="/video" element={<VideoPage />} />
         <Route path="/blog" element={<BlogPage />} />
+        <Route path="/lien-he" element={<ContactPage />} />
         <Route path="*" element={<div className="container py-5">Không tìm thấy trang.</div>} />
       </Routes></Layout></BrowserRouter>
   );
