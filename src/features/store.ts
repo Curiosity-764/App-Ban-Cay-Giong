@@ -20,9 +20,10 @@ export const store = configureStore({
 
 let prevCart = store.getState().cart.items;
 let prevUser = store.getState().user;
+let prevWishlist = store.getState().wishlist.byUser;
 
 store.subscribe(() => {
-    const { cart, user } = store.getState();
+    const { cart, user, wishlist } = store.getState();
     if (cart.items !== prevCart) {
         setItem('cart', cart.items);
         prevCart = cart.items;
@@ -30,6 +31,10 @@ store.subscribe(() => {
     if (user !== prevUser) {
         setItem('user', user);
         prevUser = user;
+    }
+    if (wishlist.byUser !== prevWishlist) {
+        setItem('wishlist', wishlist.byUser);
+        prevWishlist = wishlist.byUser;
     }
 });
 

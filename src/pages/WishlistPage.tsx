@@ -1,14 +1,32 @@
 import { Link } from 'react-router-dom';
-import { useAppSelector } from '../features/hooks';
-import { toggleWishlist } from '../features/wishlist/wishlistSlice';
-import { useAppDispatch } from '../features/hooks';
+import { useAppDispatch, useAppSelector } from '../features/hooks';
+import {
+    clearWishlist,
+    getWishlistUserKey,
+    toggleWishlist,
+} from '../features/wishlist/wishlistSlice';
 
 export default function WishlistPage() {
     const dispatch = useAppDispatch();
-    const wishlistIds = useAppSelector((state) => state.wishlist.items);
+    const user = useAppSelector((state) => state.user);
+    const userKey = getWishlistUserKey(user);
+
+    const wishlistIds = useAppSelector((state) =>
+        userKey ? state.wishlist.byUser[userKey] ?? [] : []
+    );
+
     const products = useAppSelector((state) =>
         state.products.items.filter((product) => wishlistIds.includes(product.id))
     );
+
+    if (!userKey) {
+        return (
+            <div className="container py-5 text-center" style={{ minHeight: '70vh' }}>
+                <h5 className="text-muted mb-3">Đăng nhập để xem danh sách yêu thích</h5>
+                <Link to="/login" className="btn btn-success">Đăng nhập</Link>
+            </div>
+        );
+    }
 
     return (
         <div className="container py-4" style={{ minHeight: '70vh' }}>
@@ -19,7 +37,7 @@ export default function WishlistPage() {
                 {products.length > 0 && (
                     <button
                         className="btn btn-outline-danger btn-sm"
-                        onClick={() => dispatch(toggleWishlist(''))}
+                        onClick={() => dispatch(clearWishlist(userKey))}
                     >
                         Xóa tất cả
                     </button>
@@ -58,7 +76,9 @@ export default function WishlistPage() {
                                         </Link>
                                         <button
                                             className="btn btn-outline-danger"
-                                            onClick={() => dispatch(toggleWishlist(product.id))}
+                                            onClick={() =>
+                                                dispatch(toggleWishlist({ userKey, productId: product.id }))
+                                            }
                                             title="Bỏ yêu thích"
                                         >
                                             ♥
