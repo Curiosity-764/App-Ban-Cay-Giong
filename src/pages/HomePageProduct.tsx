@@ -1,4 +1,4 @@
-    import { useEffect, useState } from 'react';
+    import { useEffect, useState,useMemo } from 'react';
     import { useAppDispatch, useAppSelector } from '../features/hooks';
     import { fetchProducts, setCategory, setSubCategory, setSaleFilter } from '../features/products/productsSlice';
     import ProductCard from '../components/ProductCard';
@@ -47,22 +47,29 @@
             return () => clearInterval(timer);
         }, []);
 
-        let visibleProducts = items;
+        const visibleProducts = useMemo(() => {
+    let filtered = items;
 
-        if (isSaleFilterActive) {
-            visibleProducts = visibleProducts.filter(p => p.onSale === true);
-        } else {
-            visibleProducts = activeCategory === 'Tất cả' ? items : items.filter(p => p.category === activeCategory);
-            if (activeSubCategory) {
-                visibleProducts = visibleProducts.filter(p => p.subCategory === activeSubCategory);
-            }
-        }
+    if (isSaleFilterActive) {
+        filtered = filtered.filter(p => p.onSale === true);
+    } else {
+        filtered = activeCategory === 'Tất cả' 
+            ? items 
+            : items.filter(p => p.category === activeCategory);
 
-        if (searchTerm) {
-            visibleProducts = visibleProducts.filter(p => 
-                p.name.toLocaleLowerCase('vi').includes(searchTerm)
-            );
+        if (activeSubCategory) {
+            filtered = filtered.filter(p => p.subCategory === activeSubCategory);
         }
+    }
+
+    if (searchTerm) {
+        filtered = filtered.filter(p => 
+            p.name.toLocaleLowerCase('vi').includes(searchTerm)
+        );
+    }
+
+    return filtered;
+}, [items, isSaleFilterActive, activeCategory, activeSubCategory, searchTerm]);
 
         useEffect(() => {
             setPagination(prev => ({

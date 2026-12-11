@@ -1,8 +1,9 @@
+import { memo } from 'react';
 import type { Product } from '../data/products';
 import { Link } from 'react-router-dom';
 
-export default function ProductCard({ product }: { product: Product }) {
-    const hasDiscount = product.onSale && product.percentage;
+function ProductCard({ product }: { product: Product }) {
+    const hasDiscount = Boolean(product.onSale && product.percentage);
     const salePrice = hasDiscount 
         ? product.price - (product.price * product.percentage! / 100) 
         : product.price;
@@ -52,3 +53,5 @@ export default function ProductCard({ product }: { product: Product }) {
         </Link>
     );
 }
+
+export default memo(ProductCard);
