@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useAppDispatch, useAppSelector } from '../features/hooks';
 import { fetchPosts, addNewPost } from '../features/blog/blogSlice';
 import Pagination from '../components/pagination/Pagination';
+import { Link } from 'react-router-dom';
 
 export default function BlogPage() {
     const dispatch = useAppDispatch();
@@ -78,29 +79,34 @@ export default function BlogPage() {
             )}
 
             <div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                {currentPosts.map(post => (
-                    <div key={post.id} className="col">
-                        <div className="card h-100 border-0 shadow-sm">
-                            <div className="card-body p-4 d-flex flex-column">
-                                <h5 className="fw-bold mb-2 text-truncate" style={{ color: '#2d5016' }}>{post.title}</h5>
-                                <div className="text-muted small mb-3">
-                                    Đăng bởi <strong>{post.author}</strong>
-                                </div>
-                                <p 
-                                    className="mb-0 text-secondary flex-grow-1" 
-                                    style={{ 
-                                        display: '-webkit-box', 
-                                        WebkitLineClamp: 4, 
-                                        WebkitBoxOrient: 'vertical', 
-                                        overflow: 'hidden' 
-                                    }}
-                                >
-                                    {post.content}
-                                </p>
-                            </div>
-                        </div>
+             {currentPosts.map(post => (
+    <div key={post.id} className="col">
+        <Link to={`/blog/${post.id}`} className="text-decoration-none">
+            <div className="card h-100 border-0 shadow-sm product-card">
+                <div className="card-body p-4 d-flex flex-column">
+                    <h5 className="fw-bold mb-2" style={{ color: '#2d5016' }}>
+                        {post.title}
+                    </h5>
+                    <div className="text-muted small mb-3">
+                        Đăng bởi <strong>{post.author}</strong>
                     </div>
-                ))}
+                    <p 
+                        className="mb-0 text-secondary flex-grow-1" 
+                        style={{ 
+                            display: '-webkit-box', 
+                            WebkitLineClamp: 3, 
+                            WebkitBoxOrient: 'vertical', 
+                            overflow: 'hidden' 
+                        }}
+                    >
+                        {post.content}
+                    </p>
+                    <span className="text-success fw-bold mt-3 small">Đọc tiếp &rarr;</span>
+                </div>
+            </div>
+        </Link>
+    </div>
+))}
             </div>
 
             <Pagination 

@@ -9,7 +9,7 @@ export interface Post {
     date: string;
 }
 
-const API_URL = 'https://6b12b05d346a7b14ea754dd3.mockapi.io/posts';
+const API_URL = 'http://localhost:3001/posts';
 
 export const fetchPosts = createAsyncThunk('blog/fetchPosts', async () => {
     const response = await axios.get<Post[]>(API_URL);
