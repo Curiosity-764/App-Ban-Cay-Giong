@@ -12,6 +12,7 @@ import Register from './pages/Register';
 import BlogPage from './pages/BlogPage';
 import OrderHistoryPage from './pages/OrderHistoryPage';
 import ContactPage from './pages/ContactPage';
+import BlogDetail from './pages/BlogDetail';
 
 export default function App() {
   return (
@@ -29,6 +30,7 @@ export default function App() {
         <Route path="/video" element={<VideoPage />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/lien-he" element={<ContactPage />} />
+        <Route path="/blog/:id" element={<BlogDetail />} />
         <Route path="*" element={<div className="container py-5">Không tìm thấy trang.</div>} />
       </Routes></Layout></BrowserRouter>
   );

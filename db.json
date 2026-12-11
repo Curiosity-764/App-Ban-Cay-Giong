@@ -751,6 +751,913 @@
       "category": "COMBO TIỆN ÍCH",
       "onSale": true,
       "percentage": 5
+    },
+    {
+      "id": "p71",
+      "name": "Tháp trồng rau đứng 5 tầng",
+      "description": "Thiết kế nhiều tầng tiết kiệm diện tích, phù hợp trồng rau ăn lá tại ban công hoặc sân thượng.",
+      "price": 385000,
+      "image": "https://i.ebayimg.com/images/g/xcIAAOSwbORoW803/s-l500.jpg",
+      "stock": 18,
+      "unit": "bộ",
+      "category": "THÁP TRỒNG – TRỤ TRỒNG"
+    },
+    {
+      "id": "p72",
+      "name": "Tháp trồng rau đứng 7 tầng",
+      "description": "Các hốc trồng bố trí quanh thân tháp, thuận tiện chăm sóc vườn rau gia đình.",
+      "price": 520000,
+      "image": "https://s.alicdn.com/%40sc04/kf/H480168fcd87544d0a4e4371c9d6a5310Z/FM-New-Agricultural-Greenhouse-Indoor-Aeroponic-Hydroponic-System-Pineapple-Tower-Garden-Hydroponic-Growing-System-Vertical.jpg",
+      "stock": 12,
+      "unit": "bộ",
+      "category": "THÁP TRỒNG – TRỤ TRỒNG"
+    },
+    {
+      "id": "p73",
+      "name": "Trụ trồng dâu tây 4 tầng",
+      "description": "Trụ nhựa có nhiều vị trí đặt cây, thích hợp cho dâu tây và các loại rau nhỏ.",
+      "price": 295000,
+      "image": "https://media.wickes.co.uk/image/upload/b_rgb%3AFFFFFF%2Cc_pad%2Cdpr_1.0%2Cf_jpg%2Ch_500%2Cq_auto%3Agood%2Cw_500/c_pad%2Ch_500%2Cw_500/v1/products/wickes/GPID_5000214075_00?pgw=1",
+      "stock": 20,
+      "unit": "trụ",
+      "category": "THÁP TRỒNG – TRỤ TRỒNG"
+    },
+    {
+      "id": "p74",
+      "name": "Tháp trồng cây thủy canh mini",
+      "description": "Bộ trồng cây gọn nhẹ dành cho không gian nhỏ, thiết kế dễ tháo lắp và vệ sinh.",
+      "price": 690000,
+      "image": "https://image.made-in-china.com/2f0j00EkrgUdaKgios/Multi-Layer-Vertical-Stackable-Hanging-Stacking-Planter-Box-Set-Plastic-Planter-Tier-Garden-Tower-Flower-Plant-Pot.webp",
+      "stock": 8,
+      "unit": "bộ",
+      "category": "THÁP TRỒNG – TRỤ TRỒNG"
+    },
+    {
+      "id": "p75",
+      "name": "Trụ trồng rau lắp ghép 6 module",
+      "description": "Các module có thể ghép nối theo chiều cao mong muốn, phù hợp nhiều vị trí trồng.",
+      "price": 450000,
+      "image": "https://i.ebayimg.com/images/g/xcIAAOSwbORoW803/s-l500.jpg",
+      "stock": 14,
+      "unit": "bộ",
+      "category": "THÁP TRỒNG – TRỤ TRỒNG"
+    },
+    {
+      "id": "p76",
+      "name": "Chậu tháp trồng rau 3 tầng",
+      "description": "Chậu tầng xếp chồng, có lỗ thoát nước và khay hứng nước phía dưới.",
+      "price": 210000,
+      "image": "https://s.alicdn.com/%40sc04/kf/H480168fcd87544d0a4e4371c9d6a5310Z/FM-New-Agricultural-Greenhouse-Indoor-Aeroponic-Hydroponic-System-Pineapple-Tower-Garden-Hydroponic-Growing-System-Vertical.jpg",
+      "stock": 25,
+      "unit": "bộ",
+      "category": "THÁP TRỒNG – TRỤ TRỒNG"
+    },
+    {
+      "id": "p77",
+      "name": "Trụ trồng cây cảnh dạng xoắn",
+      "description": "Kiểu dáng đứng tạo điểm nhấn cho góc vườn, dùng cho cây cảnh kích thước nhỏ.",
+      "price": 175000,
+      "image": "https://media.wickes.co.uk/image/upload/b_rgb%3AFFFFFF%2Cc_pad%2Cdpr_1.0%2Cf_jpg%2Ch_500%2Cq_auto%3Agood%2Cw_500/c_pad%2Ch_500%2Cw_500/v1/products/wickes/GPID_5000214075_00?pgw=1",
+      "stock": 16,
+      "unit": "trụ",
+      "category": "THÁP TRỒNG – TRỤ TRỒNG"
+    },
+    {
+      "id": "p78",
+      "name": "Tháp trồng rau có khay chứa nước",
+      "description": "Khay chứa nước hỗ trợ dự trữ nước tưới, phù hợp vườn rau gia đình.",
+      "price": 560000,
+      "image": "https://image.made-in-china.com/2f0j00EkrgUdaKgios/Multi-Layer-Vertical-Stackable-Hanging-Stacking-Planter-Box-Set-Plastic-Planter-Tier-Garden-Tower-Flower-Plant-Pot.webp",
+      "stock": 10,
+      "unit": "bộ",
+      "category": "THÁP TRỒNG – TRỤ TRỒNG"
+    },
+    {
+      "id": "p79",
+      "name": "Trụ trồng sen đá nhiều ngăn",
+      "description": "Thiết kế nhiều hốc nhỏ để sắp xếp sen đá và cây mọng nước.",
+      "price": 195000,
+      "image": "https://i.ebayimg.com/images/g/xcIAAOSwbORoW803/s-l500.jpg",
+      "stock": 22,
+      "unit": "trụ",
+      "category": "THÁP TRỒNG – TRỤ TRỒNG"
+    },
+    {
+      "id": "p80",
+      "name": "Bộ khay trồng rau đứng 4 tầng",
+      "description": "Bộ khay xếp tầng có chân đỡ chắc chắn, thuận tiện bố trí sát tường.",
+      "price": 340000,
+      "image": "https://s.alicdn.com/%40sc04/kf/H480168fcd87544d0a4e4371c9d6a5310Z/FM-New-Agricultural-Greenhouse-Indoor-Aeroponic-Hydroponic-System-Pineapple-Tower-Garden-Hydroponic-Growing-System-Vertical.jpg",
+      "stock": 13,
+      "unit": "bộ",
+      "category": "THÁP TRỒNG – TRỤ TRỒNG"
+    },
+    {
+      "id": "p81",
+      "name": "Sỏi trắng trang trí 1kg",
+      "description": "Sỏi màu trắng tự nhiên, dùng phủ mặt chậu cây, tiểu cảnh và hồ cảnh nhỏ.",
+      "price": 25000,
+      "image": "https://static.wixstatic.com/media/e80ea3_e1ef0dcd00e14b8db3b8fe639222a74e~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e80ea3_e1ef0dcd00e14b8db3b8fe639222a74e~mv2.png",
+      "stock": 100,
+      "unit": "gói",
+      "category": "SỎI TRANG TRÍ"
+    },
+    {
+      "id": "p82",
+      "name": "Sỏi vàng tự nhiên 1kg",
+      "description": "Sỏi tông vàng nhạt, phù hợp trang trí chậu cây và bố cục tiểu cảnh.",
+      "price": 22000,
+      "image": "https://images.thdstatic.com/productImages/58b117d2-8fa0-47f8-9753-9db584c4cbf2/svn/bagged-landscape-rocks-l260517p002y-64_600.jpg",
+      "stock": 90,
+      "unit": "gói",
+      "category": "SỎI TRANG TRÍ"
+    },
+    {
+      "id": "p83",
+      "name": "Sỏi đen bóng trang trí 1kg",
+      "description": "Sỏi màu đen bóng tạo điểm nhấn cho chậu cây và bể thủy sinh.",
+      "price": 30000,
+      "image": "https://bilder.obi.de/9c87c361-9862-49f9-9c2d-df0c5382e2c8/prZZK/402602_9004179321462_Marmorzierkiesel_EbanoSchwarz_715mm_SACK.jpg",
+      "stock": 75,
+      "unit": "gói",
+      "category": "SỎI TRANG TRÍ"
+    },
+    {
+      "id": "p84",
+      "name": "Sỏi cuội suối nhiều kích thước 2kg",
+      "description": "Cuội tròn nhiều cỡ, dùng trang trí sân vườn, chậu cảnh và hòn non bộ.",
+      "price": 45000,
+      "image": "https://images.thdstatic.com/productImages/58b117d2-8fa0-47f8-9753-9db584c4cbf2/svn/bagged-landscape-rocks-l260517p002y-64_600.jpg",
+      "stock": 60,
+      "unit": "túi",
+      "category": "SỎI TRANG TRÍ"
+    },
+    {
+      "id": "p85",
+      "name": "Đá màu trang trí chậu cây 500g",
+      "description": "Đá trang trí nhiều màu, thích hợp phủ mặt đất trong chậu cây mini.",
+      "price": 18000,
+      "image": "https://static.wixstatic.com/media/e80ea3_e1ef0dcd00e14b8db3b8fe639222a74e~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e80ea3_e1ef0dcd00e14b8db3b8fe639222a74e~mv2.png",
+      "stock": 120,
+      "unit": "gói",
+      "category": "SỎI TRANG TRÍ"
+    },
+    {
+      "id": "p86",
+      "name": "Sỏi thạch anh trắng 1kg",
+      "description": "Sỏi thạch anh sáng màu dùng cho tiểu cảnh và trang trí bình cây.",
+      "price": 55000,
+      "image": "https://static.wixstatic.com/media/e80ea3_e1ef0dcd00e14b8db3b8fe639222a74e~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e80ea3_e1ef0dcd00e14b8db3b8fe639222a74e~mv2.png",
+      "stock": 45,
+      "unit": "gói",
+      "category": "SỎI TRANG TRÍ"
+    },
+    {
+      "id": "p87",
+      "name": "Đá nham thạch đỏ 1kg",
+      "description": "Đá nhẹ có bề mặt xốp, dùng trang trí chậu cây và bố cục hồ cảnh.",
+      "price": 40000,
+      "image": "https://images.thdstatic.com/productImages/58b117d2-8fa0-47f8-9753-9db584c4cbf2/svn/bagged-landscape-rocks-l260517p002y-64_600.jpg",
+      "stock": 55,
+      "unit": "gói",
+      "category": "SỎI TRANG TRÍ"
+    },
+    {
+      "id": "p88",
+      "name": "Sỏi suối nâu tự nhiên 2kg",
+      "description": "Sỏi màu nâu đất tạo vẻ tự nhiên cho tiểu cảnh và bồn cây.",
+      "price": 38000,
+      "image": "https://bilder.obi.de/9c87c361-9862-49f9-9c2d-df0c5382e2c8/prZZK/402602_9004179321462_Marmorzierkiesel_EbanoSchwarz_715mm_SACK.jpg",
+      "stock": 50,
+      "unit": "túi",
+      "category": "SỎI TRANG TRÍ"
+    },
+    {
+      "id": "p89",
+      "name": "Đá cuội trắng mini 1kg",
+      "description": "Đá cuội kích thước nhỏ, phù hợp chậu sen đá và terrarium.",
+      "price": 35000,
+      "image": "https://images.thdstatic.com/productImages/58b117d2-8fa0-47f8-9753-9db584c4cbf2/svn/bagged-landscape-rocks-l260517p002y-64_600.jpg",
+      "stock": 65,
+      "unit": "gói",
+      "category": "SỎI TRANG TRÍ"
+    },
+    {
+      "id": "p90",
+      "name": "Combo sỏi trang trí 3 màu",
+      "description": "Bộ ba túi sỏi trắng, vàng và đen để phối màu cho nhiều chậu cây.",
+      "price": 65000,
+      "image": "https://static.wixstatic.com/media/e80ea3_e1ef0dcd00e14b8db3b8fe639222a74e~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e80ea3_e1ef0dcd00e14b8db3b8fe639222a74e~mv2.png",
+      "stock": 35,
+      "unit": "bộ",
+      "category": "SỎI TRANG TRÍ"
+    },
+    {
+      "id": "p91",
+      "name": "Hàng rào nhựa giả gỗ 30cm",
+      "description": "Tấm hàng rào nhựa lắp ghép, phù hợp phân chia bồn hoa và lối đi sân vườn.",
+      "price": 45000,
+      "image": "https://www.aquatix-2u.co.uk/cdn/shop/files/85ed9f31-1662-479a-ae76-082bc55233dc_800x.jpg?v=1747997963",
+      "stock": 80,
+      "unit": "tấm",
+      "category": "HÀNG RÀO NHỰA"
+    },
+    {
+      "id": "p92",
+      "name": "Hàng rào nhựa trắng trang trí 45cm",
+      "description": "Thiết kế màu trắng đơn giản, dùng viền bồn hoa và khu vực trồng cây.",
+      "price": 59000,
+      "image": "https://img.ltwebstatic.com/images3_spmp/2024/04/25/af/1714016454fee0452b42fbec37cb53c8c7611bc087.webp",
+      "stock": 60,
+      "unit": "tấm",
+      "category": "HÀNG RÀO NHỰA"
+    },
+    {
+      "id": "p93",
+      "name": "Bộ hàng rào nhựa lắp ghép 2m",
+      "description": "Bộ thanh rào và chốt nối, dễ bố trí quanh bồn cây nhỏ.",
+      "price": 165000,
+      "image": "https://www.aquatix-2u.co.uk/cdn/shop/files/85ed9f31-1662-479a-ae76-082bc55233dc_800x.jpg?v=1747997963",
+      "stock": 25,
+      "unit": "bộ",
+      "category": "HÀNG RÀO NHỰA"
+    },
+    {
+      "id": "p94",
+      "name": "Hàng rào nhựa màu nâu 30cm",
+      "description": "Chất liệu nhựa dùng ngoài trời, màu nâu phù hợp phong cách sân vườn tự nhiên.",
+      "price": 52000,
+      "image": "https://img.ltwebstatic.com/images3_spmp/2024/04/25/af/1714016454fee0452b42fbec37cb53c8c7611bc087.webp",
+      "stock": 70,
+      "unit": "tấm",
+      "category": "HÀNG RÀO NHỰA"
+    },
+    {
+      "id": "p95",
+      "name": "Viền hàng rào nhựa uốn cong 2m",
+      "description": "Dạng cuộn linh hoạt để tạo đường viền cong quanh bồn hoa.",
+      "price": 85000,
+      "image": "https://www.aquatix-2u.co.uk/cdn/shop/files/85ed9f31-1662-479a-ae76-082bc55233dc_800x.jpg?v=1747997963",
+      "stock": 40,
+      "unit": "cuộn",
+      "category": "HÀNG RÀO NHỰA"
+    },
+    {
+      "id": "p96",
+      "name": "Cọc hàng rào nhựa mini 20cm",
+      "description": "Cọc nhựa nhỏ dùng cố định dây viền và phân định khu vực trồng cây.",
+      "price": 12000,
+      "image": "https://img.ltwebstatic.com/images3_spmp/2024/04/25/af/1714016454fee0452b42fbec37cb53c8c7611bc087.webp",
+      "stock": 150,
+      "unit": "cọc",
+      "category": "HÀNG RÀO NHỰA"
+    },
+    {
+      "id": "p97",
+      "name": "Bộ hàng rào nhựa xanh lá 10 tấm",
+      "description": "Các tấm rào ghép nối nhanh, thích hợp trang trí ban công và sân nhỏ.",
+      "price": 125000,
+      "image": "https://www.aquatix-2u.co.uk/cdn/shop/files/85ed9f31-1662-479a-ae76-082bc55233dc_800x.jpg?v=1747997963",
+      "stock": 30,
+      "unit": "bộ",
+      "category": "HÀNG RÀO NHỰA"
+    },
+    {
+      "id": "p98",
+      "name": "Hàng rào nhựa vân tre 40cm",
+      "description": "Bề mặt vân tre tạo cảm giác tự nhiên, dùng làm viền tiểu cảnh.",
+      "price": 68000,
+      "image": "https://img.ltwebstatic.com/images3_spmp/2024/04/25/af/1714016454fee0452b42fbec37cb53c8c7611bc087.webp",
+      "stock": 35,
+      "unit": "tấm",
+      "category": "HÀNG RÀO NHỰA"
+    },
+    {
+      "id": "p99",
+      "name": "Chân cắm hàng rào nhựa thay thế",
+      "description": "Phụ kiện chân cắm dùng thay thế cho các tấm hàng rào lắp ghép.",
+      "price": 8000,
+      "image": "https://www.aquatix-2u.co.uk/cdn/shop/files/85ed9f31-1662-479a-ae76-082bc55233dc_800x.jpg?v=1747997963",
+      "stock": 100,
+      "unit": "cái",
+      "category": "HÀNG RÀO NHỰA"
+    },
+    {
+      "id": "p100",
+      "name": "Bộ hàng rào nhựa trang trí bồn hoa",
+      "description": "Bộ rào thấp gồm nhiều đoạn nối, phù hợp khoanh vùng bồn hoa.",
+      "price": 99000,
+      "image": "https://img.ltwebstatic.com/images3_spmp/2024/04/25/af/1714016454fee0452b42fbec37cb53c8c7611bc087.webp",
+      "stock": 32,
+      "unit": "bộ",
+      "category": "HÀNG RÀO NHỰA"
+    },
+    {
+      "id": "p101",
+      "name": "Ống thép bọc nhựa phi 16 dài 1m",
+      "description": "Ống thép có lớp phủ nhựa bảo vệ bề mặt, dùng làm khung đỡ cây và giàn nhỏ.",
+      "price": 28000,
+      "image": "https://i5.walmartimages.com/seo/Bibana-26-Piece-57-Adjustable-Garden-Plant-Support-Stakes-Kit-Heavy-Duty-Plastic-Coated-Steel-Climbing-Frame-Trellis-Tomatoes-Cucumbers-Beans-Vines-R_f6a65a5f-cf5b-48eb-b8ab-ad9c7f279edf.e677b22d5182319a15b1828802381fce.jpeg",
+      "stock": 100,
+      "unit": "cây",
+      "category": "ỐNG THÉP BỌC NHỰA"
+    },
+    {
+      "id": "p102",
+      "name": "Ống thép bọc nhựa phi 20 dài 1m",
+      "description": "Thanh ống cứng cáp, phù hợp làm khung vườn và giá đỡ chậu.",
+      "price": 35000,
+      "image": "https://ae01.alicdn.com/kf/Scd4e21f368ff4119b4ce0a470ffe7ec0s/Plant-Stakes-Garden-Flower-Climbing-Vine-Rack-Pillar-Plastic-Coated-Steel-Pipe-Plant-Trellis-Supporting-Frame.jpg",
+      "stock": 85,
+      "unit": "cây",
+      "category": "ỐNG THÉP BỌC NHỰA"
+    },
+    {
+      "id": "p103",
+      "name": "Ống thép bọc nhựa phi 16 dài 2m",
+      "description": "Ống bọc nhựa dùng làm thanh giằng cho giàn trồng cây ngoài trời.",
+      "price": 52000,
+      "image": "https://i5.walmartimages.com/seo/Bibana-26-Piece-57-Adjustable-Garden-Plant-Support-Stakes-Kit-Heavy-Duty-Plastic-Coated-Steel-Climbing-Frame-Trellis-Tomatoes-Cucumbers-Beans-Vines-R_f6a65a5f-cf5b-48eb-b8ab-ad9c7f279edf.e677b22d5182319a15b1828802381fce.jpeg",
+      "stock": 60,
+      "unit": "cây",
+      "category": "ỐNG THÉP BỌC NHỰA"
+    },
+    {
+      "id": "p104",
+      "name": "Ống thép bọc nhựa phi 25 dài 1m",
+      "description": "Ống đường kính lớn hơn, phù hợp kết cấu khung trồng cây quy mô gia đình.",
+      "price": 48000,
+      "image": "https://ae01.alicdn.com/kf/Scd4e21f368ff4119b4ce0a470ffe7ec0s/Plant-Stakes-Garden-Flower-Climbing-Vine-Rack-Pillar-Plastic-Coated-Steel-Pipe-Plant-Trellis-Supporting-Frame.jpg",
+      "stock": 50,
+      "unit": "cây",
+      "category": "ỐNG THÉP BỌC NHỰA"
+    },
+    {
+      "id": "p105",
+      "name": "Khớp nối ống thép chữ T",
+      "description": "Phụ kiện nối ba hướng, hỗ trợ lắp ráp khung giàn từ ống bọc nhựa.",
+      "price": 12000,
+      "image": "https://i5.walmartimages.com/seo/Bibana-26-Piece-57-Adjustable-Garden-Plant-Support-Stakes-Kit-Heavy-Duty-Plastic-Coated-Steel-Climbing-Frame-Trellis-Tomatoes-Cucumbers-Beans-Vines-R_f6a65a5f-cf5b-48eb-b8ab-ad9c7f279edf.e677b22d5182319a15b1828802381fce.jpeg",
+      "stock": 120,
+      "unit": "cái",
+      "category": "ỐNG THÉP BỌC NHỰA"
+    },
+    {
+      "id": "p106",
+      "name": "Khớp nối ống thép chữ L",
+      "description": "Đầu nối góc vuông dùng ghép các thanh ống thành khung.",
+      "price": 10000,
+      "image": "https://ae01.alicdn.com/kf/Scd4e21f368ff4119b4ce0a470ffe7ec0s/Plant-Stakes-Garden-Flower-Climbing-Vine-Rack-Pillar-Plastic-Coated-Steel-Pipe-Plant-Trellis-Supporting-Frame.jpg",
+      "stock": 120,
+      "unit": "cái",
+      "category": "ỐNG THÉP BỌC NHỰA"
+    },
+    {
+      "id": "p107",
+      "name": "Nắp bịt đầu ống thép bọc nhựa",
+      "description": "Nắp nhựa giúp che đầu ống, hoàn thiện khung và hạn chế bụi lọt vào.",
+      "price": 5000,
+      "image": "https://i5.walmartimages.com/seo/Bibana-26-Piece-57-Adjustable-Garden-Plant-Support-Stakes-Kit-Heavy-Duty-Plastic-Coated-Steel-Climbing-Frame-Trellis-Tomatoes-Cucumbers-Beans-Vines-R_f6a65a5f-cf5b-48eb-b8ab-ad9c7f279edf.e677b22d5182319a15b1828802381fce.jpeg",
+      "stock": 200,
+      "unit": "cái",
+      "category": "ỐNG THÉP BỌC NHỰA"
+    },
+    {
+      "id": "p108",
+      "name": "Kẹp cố định ống vào tường",
+      "description": "Kẹp nhựa dùng cố định ống làm giàn hoặc khung đỡ sát tường.",
+      "price": 9000,
+      "image": "https://ae01.alicdn.com/kf/Scd4e21f368ff4119b4ce0a470ffe7ec0s/Plant-Stakes-Garden-Flower-Climbing-Vine-Rack-Pillar-Plastic-Coated-Steel-Pipe-Plant-Trellis-Supporting-Frame.jpg",
+      "stock": 100,
+      "unit": "cái",
+      "category": "ỐNG THÉP BỌC NHỰA"
+    },
+    {
+      "id": "p109",
+      "name": "Bộ khung giàn leo bằng ống bọc nhựa",
+      "description": "Bộ thanh ống và khớp nối để tạo giàn cho cây leo tại nhà.",
+      "price": 245000,
+      "image": "https://i5.walmartimages.com/seo/Bibana-26-Piece-57-Adjustable-Garden-Plant-Support-Stakes-Kit-Heavy-Duty-Plastic-Coated-Steel-Climbing-Frame-Trellis-Tomatoes-Cucumbers-Beans-Vines-R_f6a65a5f-cf5b-48eb-b8ab-ad9c7f279edf.e677b22d5182319a15b1828802381fce.jpeg",
+      "stock": 18,
+      "unit": "bộ",
+      "category": "ỐNG THÉP BỌC NHỰA"
+    },
+    {
+      "id": "p110",
+      "name": "Ống thép bọc nhựa phi 20 dài 2m",
+      "description": "Thanh ống phủ nhựa, dùng làm khung đỡ và giàn trồng rau.",
+      "price": 65000,
+      "image": "https://ae01.alicdn.com/kf/Scd4e21f368ff4119b4ce0a470ffe7ec0s/Plant-Stakes-Garden-Flower-Climbing-Vine-Rack-Pillar-Plastic-Coated-Steel-Pipe-Plant-Trellis-Supporting-Frame.jpg",
+      "stock": 45,
+      "unit": "cây",
+      "category": "ỐNG THÉP BỌC NHỰA"
+    },
+    {
+      "id": "p111",
+      "name": "Bộ tưới nhỏ giọt 20 đầu",
+      "description": "Bộ dây và đầu nhỏ giọt dùng tưới chậu cây theo từng vị trí.",
+      "price": 185000,
+      "image": "https://resources.sears.com.mx/medios-plazavip/mkt/6552b2f147e6d_31jpg.jpg?qlty=75&scale=500",
+      "stock": 22,
+      "unit": "bộ",
+      "category": "THIẾT BỊ TƯỚI TỰ ĐỘNG"
+    },
+    {
+      "id": "p112",
+      "name": "Cảm biến độ ẩm đất mini",
+      "description": "Thiết bị theo dõi độ ẩm đất, hỗ trợ kiểm tra tình trạng giá thể trong chậu.",
+      "price": 95000,
+      "image": "https://www.verticalgardensdirect.com.au/cdn/shop/files/Maze-moisture-sensing-irrigation-drip-kit-main-image_1024x1024.png?v=1722424127",
+      "stock": 25,
+      "unit": "cái",
+      "category": "THIẾT BỊ TƯỚI TỰ ĐỘNG"
+    },
+    {
+      "id": "p113",
+      "name": "Bộ chia nước tưới 4 cổng",
+      "description": "Bộ chia đường nước thành bốn nhánh, thuận tiện bố trí hệ thống tưới.",
+      "price": 78000,
+      "image": "https://resources.sears.com.mx/medios-plazavip/mkt/6552b2f147e6d_31jpg.jpg?qlty=75&scale=500",
+      "stock": 30,
+      "unit": "bộ",
+      "category": "THIẾT BỊ TƯỚI TỰ ĐỘNG"
+    },
+    {
+      "id": "p114",
+      "name": "Đá Vermiculite 1kg",
+      "description": "Giá thể khoáng nhẹ hỗ trợ giữ ẩm và làm thoáng hỗn hợp trồng cây.",
+      "price": 48000,
+      "image": "https://www.feralfoliage.com/images/potting-mix-perlite-pumice-vermiculite-comparison.jpg",
+      "stock": 55,
+      "unit": "gói",
+      "category": "ĐẤT SẠCH VÀ GIÁ THỂ"
+    },
+    {
+      "id": "p115",
+      "name": "Vỏ trấu hun 5dm³",
+      "description": "Vật liệu hữu cơ nhẹ dùng phối trộn giá thể và cải thiện độ thoáng.",
+      "price": 32000,
+      "image": "https://www.feralfoliage.com/images/potting-mix-perlite-pumice-vermiculite-comparison.jpg",
+      "stock": 70,
+      "unit": "bao",
+      "category": "ĐẤT SẠCH VÀ GIÁ THỂ"
+    },
+    {
+      "id": "p116",
+      "name": "Đá pumice trồng cây 1kg",
+      "description": "Đá khoáng nhẹ dùng phối trộn giá thể cho cây cảnh và sen đá.",
+      "price": 60000,
+      "image": "https://www.feralfoliage.com/images/potting-mix-perlite-pumice-vermiculite-comparison.jpg",
+      "stock": 45,
+      "unit": "gói",
+      "category": "ĐẤT SẠCH VÀ GIÁ THỂ"
+    },
+    {
+      "id": "p117",
+      "name": "Hạt giống cải kale xanh",
+      "description": "Giống rau lá có thể trồng trong thùng xốp hoặc chậu lớn tại nhà.",
+      "price": 35000,
+      "image": "https://cdn.shopify.com/s/files/1/0019/9730/8015/products/1_1075x1075.png?v=1628689543",
+      "stock": 65,
+      "unit": "gói",
+      "category": "HẠT GIỐNG RAU HOA"
+    },
+    {
+      "id": "p118",
+      "name": "Hạt giống rau muống cao sản",
+      "description": "Giống rau dễ trồng, phù hợp gieo trong khay hoặc luống nhỏ.",
+      "price": 18000,
+      "image": "https://cdn.shopify.com/s/files/1/0019/9730/8015/products/1_1075x1075.png?v=1628689543",
+      "stock": 110,
+      "unit": "gói",
+      "category": "HẠT GIỐNG RAU HOA"
+    },
+    {
+      "id": "p119",
+      "name": "Hạt giống hoa cúc lá nhám mix màu",
+      "description": "Hỗn hợp hạt giống nhiều màu, thích hợp trồng bồn hoa và chậu cảnh.",
+      "price": 28000,
+      "image": "https://cdn.shopify.com/s/files/1/0019/9730/8015/products/1_1075x1075.png?v=1628689543",
+      "stock": 75,
+      "unit": "gói",
+      "category": "HẠT GIỐNG RAU HOA"
+    },
+    {
+      "id": "p120",
+      "name": "Chậu ghép lan bằng gỗ 15cm",
+      "description": "Chậu ghép thoáng, dùng treo hoặc đặt các loại lan phù hợp.",
+      "price": 45000,
+      "image": "https://bectuoiphukien.vn/public/media/images/Khay-nhua-hd-hinh-chu-nhat-trong-rau-sach-mau-sac-theo-yeu-cau-Toan-Phat-Agri.jpg",
+      "stock": 40,
+      "unit": "chậu",
+      "category": "VẬT TƯ TRỒNG LAN"
+    },
+    {
+      "id": "p121",
+      "name": "Dớn Chile trồng lan 500g",
+      "description": "Vật liệu trồng lan đóng gói, dùng phối hợp với các giá thể phù hợp.",
+      "price": 95000,
+      "image": "https://bectuoiphukien.vn/public/media/images/Khay-nhua-hd-hinh-chu-nhat-trong-rau-sach-mau-sac-theo-yeu-cau-Toan-Phat-Agri.jpg",
+      "stock": 28,
+      "unit": "gói",
+      "category": "VẬT TƯ TRỒNG LAN"
+    },
+    {
+      "id": "p122",
+      "name": "Kẹp cố định cành hoa lan",
+      "description": "Kẹp nhỏ hỗ trợ cố định cành hoa vào que đỡ trong chậu.",
+      "price": 12000,
+      "image": "https://bectuoiphukien.vn/public/media/images/Khay-nhua-hd-hinh-chu-nhat-trong-rau-sach-mau-sac-theo-yeu-cau-Toan-Phat-Agri.jpg",
+      "stock": 100,
+      "unit": "vỉ",
+      "category": "VẬT TƯ TRỒNG LAN"
+    },
+    {
+      "id": "p123",
+      "name": "Que chống cành lan bọc nhựa",
+      "description": "Que đỡ cành có lớp bọc nhựa, dùng trong chậu lan.",
+      "price": 18000,
+      "image": "https://bectuoiphukien.vn/public/media/images/Khay-nhua-hd-hinh-chu-nhat-trong-rau-sach-mau-sac-theo-yeu-cau-Toan-Phat-Agri.jpg",
+      "stock": 80,
+      "unit": "cây",
+      "category": "VẬT TƯ TRỒNG LAN"
+    },
+    {
+      "id": "p124",
+      "name": "Móc treo chậu lan inox",
+      "description": "Móc treo chắc chắn dùng treo chậu lan ở ban công hoặc giàn.",
+      "price": 25000,
+      "image": "https://bectuoiphukien.vn/public/media/images/Khay-nhua-hd-hinh-chu-nhat-trong-rau-sach-mau-sac-theo-yeu-cau-Toan-Phat-Agri.jpg",
+      "stock": 60,
+      "unit": "cái",
+      "category": "VẬT TƯ TRỒNG LAN"
+    },
+    {
+      "id": "p125",
+      "name": "Lưới nhựa lót đáy chậu lan",
+      "description": "Miếng lưới cắt sẵn dùng lót đáy chậu, hạn chế giá thể rơi ra ngoài.",
+      "price": 15000,
+      "image": "https://bectuoiphukien.vn/public/media/images/Khay-nhua-hd-hinh-chu-nhat-trong-rau-sach-mau-sac-theo-yeu-cau-Toan-Phat-Agri.jpg",
+      "stock": 90,
+      "unit": "miếng",
+      "category": "VẬT TƯ TRỒNG LAN"
+    },
+    {
+      "id": "p126",
+      "name": "Khay kê chậu lan thoát nước",
+      "description": "Khay kê giúp nâng đáy chậu và giữ khu vực trồng lan gọn gàng.",
+      "price": 22000,
+      "image": "https://bectuoiphukien.vn/public/media/images/Khay-nhua-hd-hinh-chu-nhat-trong-rau-sach-mau-sac-theo-yeu-cau-Toan-Phat-Agri.jpg",
+      "stock": 55,
+      "unit": "cái",
+      "category": "VẬT TƯ TRỒNG LAN"
+    },
+    {
+      "id": "p127",
+      "name": "Bộ phụ kiện treo giò lan",
+      "description": "Bộ móc và dây treo dùng bố trí giò lan trong vườn.",
+      "price": 35000,
+      "image": "https://bectuoiphukien.vn/public/media/images/Khay-nhua-hd-hinh-chu-nhat-trong-rau-sach-mau-sac-theo-yeu-cau-Toan-Phat-Agri.jpg",
+      "stock": 45,
+      "unit": "bộ",
+      "category": "VẬT TƯ TRỒNG LAN"
+    },
+    {
+      "id": "p128",
+      "name": "Bẫy dính vàng theo dõi côn trùng",
+      "description": "Tấm dính màu vàng dùng theo dõi sự xuất hiện của côn trùng trong khu vực trồng cây.",
+      "price": 25000,
+      "image": "https://www.greenhousemegastore.com/cdn/shop/files/pm-scby_1.jpg?v=1728403145",
+      "stock": 100,
+      "unit": "vỉ",
+      "category": "THUỐC BẢO VỆ THỰC VẬT"
+    },
+    {
+      "id": "p129",
+      "name": "Bẫy dính xanh theo dõi côn trùng",
+      "description": "Tấm dính màu xanh dùng hỗ trợ giám sát côn trùng trong vườn.",
+      "price": 25000,
+      "image": "https://www.greenhousemegastore.com/cdn/shop/files/pm-scby_1.jpg?v=1728403145",
+      "stock": 80,
+      "unit": "vỉ",
+      "category": "THUỐC BẢO VỆ THỰC VẬT"
+    },
+    {
+      "id": "p130",
+      "name": "Lưới chắn côn trùng mắt nhỏ",
+      "description": "Lưới phủ cây giúp tạo hàng rào vật lý, hạn chế côn trùng tiếp cận cây trồng.",
+      "price": 85000,
+      "image": "https://image.made-in-china.com/2f0j00yaMoqeBKkigC/100-HDPE-Mono-Garden-Balcony-Windbreak-Vegetables-Shade-Net-Farming-Shade-Net-Coloured-Shade-Netting.webp",
+      "stock": 35,
+      "unit": "mét",
+      "category": "THUỐC BẢO VỆ THỰC VẬT"
+    },
+    {
+      "id": "p131",
+      "name": "Túi bao trái cây không dệt",
+      "description": "Túi bao trái giúp che chắn quả trong quá trình phát triển.",
+      "price": 30000,
+      "image": "https://image.made-in-china.com/2f0j00yaMoqeBKkigC/100-HDPE-Mono-Garden-Balcony-Windbreak-Vegetables-Shade-Net-Farming-Shade-Net-Coloured-Shade-Netting.webp",
+      "stock": 70,
+      "unit": "gói",
+      "category": "THUỐC BẢO VỆ THỰC VẬT"
+    },
+    {
+      "id": "p132",
+      "name": "Kẹp cố định lưới chắn côn trùng",
+      "description": "Bộ kẹp nhựa dùng cố định lưới phủ trên khung vườn.",
+      "price": 18000,
+      "image": "https://image.made-in-china.com/2f0j00yaMoqeBKkigC/100-HDPE-Mono-Garden-Balcony-Windbreak-Vegetables-Shade-Net-Farming-Shade-Net-Coloured-Shade-Netting.webp",
+      "stock": 100,
+      "unit": "gói",
+      "category": "THUỐC BẢO VỆ THỰC VẬT"
+    },
+    {
+      "id": "p133",
+      "name": "Phân cá hữu cơ dạng lỏng 500ml",
+      "description": "Sản phẩm dinh dưỡng hữu cơ dạng lỏng dành cho cây trồng, đóng chai tiện bảo quản.",
+      "price": 65000,
+      "image": "https://d2dz5gposoi2o6.cloudfront.net/ecom/prod/item_images/0/f/b/4/0fb4a0d709906b5723f545de85c092aad2e03e8a_41890020.jpg",
+      "stock": 35,
+      "unit": "chai",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": "p134",
+      "name": "Phân bánh dầu hữu cơ 1kg",
+      "description": "Phân hữu cơ dạng bánh, phù hợp bổ sung vào bộ sưu tập vật tư chăm sóc cây.",
+      "price": 55000,
+      "image": "https://zsxkvszxbhpwnvzxdydv.supabase.co/storage/v1/object/public/generated-images/kie/200f18fd-035c-4eb3-b118-608d0fce58b6/slot-1-1773031142811.png",
+      "stock": 45,
+      "unit": "gói",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": "p135",
+      "name": "Phân bón tan chậm cho cây cảnh 500g",
+      "description": "Dạng hạt tan chậm, đóng gói dùng cho cây cảnh và cây trồng chậu.",
+      "price": 78000,
+      "image": "https://zsxkvszxbhpwnvzxdydv.supabase.co/storage/v1/object/public/generated-images/kie/200f18fd-035c-4eb3-b118-608d0fce58b6/slot-1-1773031142811.png",
+      "stock": 30,
+      "unit": "gói",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": "p136",
+      "name": "Màng nhà kính PE khổ 2m",
+      "description": "Màng phủ trong suốt dùng làm vật liệu che phủ cho mô hình nhà trồng cây.",
+      "price": 95000,
+      "image": "https://image.made-in-china.com/2f0j00yaMoqeBKkigC/100-HDPE-Mono-Garden-Balcony-Windbreak-Vegetables-Shade-Net-Farming-Shade-Net-Coloured-Shade-Netting.webp",
+      "stock": 25,
+      "unit": "mét",
+      "category": "NHÀ KÍNH – NHÀ MÀNG"
+    },
+    {
+      "id": "p137",
+      "name": "Lưới chống côn trùng nhà màng 1m",
+      "description": "Lưới mắt nhỏ dùng làm vách chắn cho khu vực trồng cây có mái che.",
+      "price": 42000,
+      "image": "https://image.made-in-china.com/2f0j00yaMoqeBKkigC/100-HDPE-Mono-Garden-Balcony-Windbreak-Vegetables-Shade-Net-Farming-Shade-Net-Coloured-Shade-Netting.webp",
+      "stock": 50,
+      "unit": "mét",
+      "category": "NHÀ KÍNH – NHÀ MÀNG"
+    },
+    {
+      "id": "p138",
+      "name": "Kẹp ziczac cố định màng nhà kính",
+      "description": "Phụ kiện cố định màng phủ vào khung nhà màng.",
+      "price": 12000,
+      "image": "https://image.made-in-china.com/2f0j00yaMoqeBKkigC/100-HDPE-Mono-Garden-Balcony-Windbreak-Vegetables-Shade-Net-Farming-Shade-Net-Coloured-Shade-Netting.webp",
+      "stock": 100,
+      "unit": "mét",
+      "category": "NHÀ KÍNH – NHÀ MÀNG"
+    },
+    {
+      "id": "p139",
+      "name": "Thanh nẹp cố định màng phủ",
+      "description": "Thanh nẹp dùng kết hợp phụ kiện để cố định lớp màng che.",
+      "price": 35000,
+      "image": "https://image.made-in-china.com/2f0j00yaMoqeBKkigC/100-HDPE-Mono-Garden-Balcony-Windbreak-Vegetables-Shade-Net-Farming-Shade-Net-Coloured-Shade-Netting.webp",
+      "stock": 60,
+      "unit": "thanh",
+      "category": "NHÀ KÍNH – NHÀ MÀNG"
+    },
+    {
+      "id": "p140",
+      "name": "Bộ khung vòm nhà lưới mini",
+      "description": "Khung vòm nhỏ dùng dựng mái che cho luống rau hoặc khu ươm cây.",
+      "price": 280000,
+      "image": "https://image.made-in-china.com/2f0j00yaMoqeBKkigC/100-HDPE-Mono-Garden-Balcony-Windbreak-Vegetables-Shade-Net-Farming-Shade-Net-Coloured-Shade-Netting.webp",
+      "stock": 12,
+      "unit": "bộ",
+      "category": "NHÀ KÍNH – NHÀ MÀNG"
+    },
+    {
+      "id": "p141",
+      "name": "Lưới lan che nắng 50% khổ 2m",
+      "description": "Lưới che nắng dùng cho khu vực ươm cây và vườn trồng ngoài trời.",
+      "price": 18000,
+      "image": "https://image.made-in-china.com/2f0j00yaMoqeBKkigC/100-HDPE-Mono-Garden-Balcony-Windbreak-Vegetables-Shade-Net-Farming-Shade-Net-Coloured-Shade-Netting.webp",
+      "stock": 100,
+      "unit": "mét",
+      "category": "NHÀ KÍNH – NHÀ MÀNG"
+    },
+    {
+      "id": "p142",
+      "name": "Bộ cửa cuốn lưới nhà màng mini",
+      "description": "Phụ kiện cửa lưới dùng cho mô hình nhà trồng cây quy mô nhỏ.",
+      "price": 195000,
+      "image": "https://image.made-in-china.com/2f0j00yaMoqeBKkigC/100-HDPE-Mono-Garden-Balcony-Windbreak-Vegetables-Shade-Net-Farming-Shade-Net-Coloured-Shade-Netting.webp",
+      "stock": 8,
+      "unit": "bộ",
+      "category": "NHÀ KÍNH – NHÀ MÀNG"
+    },
+    {
+      "id": "p143",
+      "name": "Dây buộc cây chuyên dụng 100m",
+      "description": "Dây mềm dùng cố định thân cây và hỗ trợ sắp xếp cây trong nhà màng.",
+      "price": 28000,
+      "image": "https://i5.walmartimages.com/seo/Bibana-26-Piece-57-Adjustable-Garden-Plant-Support-Stakes-Kit-Heavy-Duty-Plastic-Coated-Steel-Climbing-Frame-Trellis-Tomatoes-Cucumbers-Beans-Vines-R_f6a65a5f-cf5b-48eb-b8ab-ad9c7f279edf.e677b22d5182319a15b1828802381fce.jpeg",
+      "stock": 70,
+      "unit": "cuộn",
+      "category": "NHÀ KÍNH – NHÀ MÀNG"
+    },
+    {
+      "id": "p144",
+      "name": "Đèn LED hồ thủy sinh 30cm",
+      "description": "Đèn LED dành cho hồ thủy sinh nhỏ, thiết kế gọn và dễ lắp đặt.",
+      "price": 220000,
+      "image": "https://aquariumcare.vn/upload/user/images/B%E1%BB%83%20nu%C3%B4i%20t%C3%A9p%20SHRIMP%20SET%20SMART%202%281%29.jpg",
+      "stock": 15,
+      "unit": "cái",
+      "category": "THỦY SINH VÀ CÁ CẢNH"
+    },
+    {
+      "id": "p145",
+      "name": "Cát nền thủy sinh 2kg",
+      "description": "Vật liệu nền dùng bố trí hồ thủy sinh và tạo cảnh quan dưới nước.",
+      "price": 65000,
+      "image": "https://aquariumcare.vn/upload/user/images/B%E1%BB%83%20nu%C3%B4i%20t%C3%A9p%20SHRIMP%20SET%20SMART%202%281%29.jpg",
+      "stock": 40,
+      "unit": "túi",
+      "category": "THỦY SINH VÀ CÁ CẢNH"
+    },
+    {
+      "id": "p146",
+      "name": "Cây thủy sinh ráy nana",
+      "description": "Cây thủy sinh dễ bố trí trên đá hoặc lũa trong hồ cảnh.",
+      "price": 55000,
+      "image": "https://aquariumcare.vn/upload/user/images/B%E1%BB%83%20nu%C3%B4i%20t%C3%A9p%20SHRIMP%20SET%20SMART%202%281%29.jpg",
+      "stock": 25,
+      "unit": "bụi",
+      "category": "THỦY SINH VÀ CÁ CẢNH"
+    },
+    {
+      "id": "p147",
+      "name": "Máy sủi oxy mini cho hồ cá",
+      "description": "Thiết bị sủi khí kích thước nhỏ dành cho bể cá gia đình.",
+      "price": 95000,
+      "image": "https://charterhouse-aquatics.com/cdn/shop/articles/Setting_Up_Your_Freshwater_Filter-_A_Step-by-Step_Guide_2c594573-753e-4d82-9fc9-b5f7fc5091b2.png?v=1780943020&width=1500",
+      "stock": 20,
+      "unit": "cái",
+      "category": "THỦY SINH VÀ CÁ CẢNH"
+    },
+    {
+      "id": "p148",
+      "name": "Bộ lọc mút cho hồ cá mini",
+      "description": "Bộ lọc mút nhỏ gọn dùng trong bể cá cảnh kích thước nhỏ.",
+      "price": 48000,
+      "image": "https://charterhouse-aquatics.com/cdn/shop/articles/Setting_Up_Your_Freshwater_Filter-_A_Step-by-Step_Guide_2c594573-753e-4d82-9fc9-b5f7fc5091b2.png?v=1780943020&width=1500",
+      "stock": 35,
+      "unit": "bộ",
+      "category": "THỦY SINH VÀ CÁ CẢNH"
+    },
+    {
+      "id": "p149",
+      "name": "Đá lũa trang trí hồ thủy sinh",
+      "description": "Khúc lũa trang trí tạo điểm nhấn cho bố cục hồ thủy sinh.",
+      "price": 85000,
+      "image": "https://aquariumcare.vn/upload/user/images/B%E1%BB%83%20nu%C3%B4i%20t%C3%A9p%20SHRIMP%20SET%20SMART%202%281%29.jpg",
+      "stock": 18,
+      "unit": "khúc",
+      "category": "THỦY SINH VÀ CÁ CẢNH"
+    },
+    {
+      "id": "p150",
+      "name": "Nhíp trồng cây thủy sinh 27cm",
+      "description": "Nhíp dài hỗ trợ sắp xếp cây và vật liệu nền trong hồ.",
+      "price": 45000,
+      "image": "https://charterhouse-aquatics.com/cdn/shop/articles/Setting_Up_Your_Freshwater_Filter-_A_Step-by-Step_Guide_2c594573-753e-4d82-9fc9-b5f7fc5091b2.png?v=1780943020&width=1500",
+      "stock": 30,
+      "unit": "cái",
+      "category": "THỦY SINH VÀ CÁ CẢNH"
+    },
+    {
+      "id": "p151",
+      "name": "Ống hút cặn vệ sinh hồ cá",
+      "description": "Dụng cụ vệ sinh giúp hút cặn ở nền hồ cá gia đình.",
+      "price": 68000,
+      "image": "https://charterhouse-aquatics.com/cdn/shop/articles/Setting_Up_Your_Freshwater_Filter-_A_Step-by-Step_Guide_2c594573-753e-4d82-9fc9-b5f7fc5091b2.png?v=1780943020&width=1500",
+      "stock": 22,
+      "unit": "cái",
+      "category": "THỦY SINH VÀ CÁ CẢNH"
+    },
+    {
+      "id": "p152",
+      "name": "Combo trồng rau gia vị ban công",
+      "description": "Gồm chậu trồng, đất sạch, hạt giống rau gia vị và nhãn đánh dấu cây.",
+      "price": 159000,
+      "image": "https://cdn.shopify.com/s/files/1/0019/9730/8015/products/1_1075x1075.png?v=1628689543",
+      "stock": 20,
+      "unit": "bộ",
+      "category": "COMBO TIỆN ÍCH"
+    },
+    {
+      "id": "p153",
+      "name": "Combo trang trí sen đá mini",
+      "description": "Bộ chậu nhỏ, sen đá, sỏi trang trí và dụng cụ chăm sóc cơ bản.",
+      "price": 135000,
+      "image": "https://cdn.shopify.com/s/files/1/0019/9730/8015/products/1_1075x1075.png?v=1628689543",
+      "stock": 24,
+      "unit": "bộ",
+      "category": "COMBO TIỆN ÍCH"
+    },
+    {
+      "id": "p154",
+      "name": "Chậu chữ nhật trồng rau 60cm",
+      "description": "Chậu dài có lỗ thoát nước, phù hợp trồng rau trên ban công.",
+      "price": 65000,
+      "image": "https://bectuoiphukien.vn/public/media/images/Khay-nhua-hd-hinh-chu-nhat-trong-rau-sach-mau-sac-theo-yeu-cau-Toan-Phat-Agri.jpg",
+      "stock": 45,
+      "unit": "chậu",
+      "category": "CHẬU TRỒNG CÂY",
+      "subCategory": "Chậu chữ nhật"
+    },
+    {
+      "id": "p155",
+      "name": "Kệ sắt 3 tầng đặt chậu cây",
+      "description": "Kệ nhiều tầng giúp sắp xếp chậu cây gọn gàng ở ban công.",
+      "price": 320000,
+      "image": "https://bectuoiphukien.vn/public/media/images/Khay-nhua-hd-hinh-chu-nhat-trong-rau-sach-mau-sac-theo-yeu-cau-Toan-Phat-Agri.jpg",
+      "stock": 14,
+      "unit": "kệ",
+      "category": "CHẬU TRỒNG CÂY",
+      "subCategory": "Kệ trồng"
+    },
+    {
+      "id": "p156",
+      "name": "Chậu ốp tường bán nguyệt",
+      "description": "Chậu treo tường tiết kiệm diện tích, phù hợp trồng cây rủ và hoa nhỏ.",
+      "price": 48000,
+      "image": "https://bectuoiphukien.vn/public/media/images/Khay-nhua-hd-hinh-chu-nhat-trong-rau-sach-mau-sac-theo-yeu-cau-Toan-Phat-Agri.jpg",
+      "stock": 35,
+      "unit": "chậu",
+      "category": "CHẬU TRỒNG CÂY",
+      "subCategory": "Chậu ốp tường"
+    },
+    {
+      "id": "p157",
+      "name": "Cây bạc hà chậu nhỏ",
+      "description": "Cây gia vị thơm, phù hợp trồng trong chậu đặt ở ban công hoặc bệ cửa sổ.",
+      "price": 38000,
+      "image": "https://cdn.shopify.com/s/files/1/0019/9730/8015/products/1_1075x1075.png?v=1628689543",
+      "stock": 50,
+      "unit": "chậu",
+      "category": "CÂY GIỐNG VÀ HOA CHẬU",
+      "subCategory": "Chậu rau gia vị"
+    },
+    {
+      "id": "p158",
+      "name": "Cây ớt chỉ thiên giống",
+      "description": "Cây con đã bén rễ, thích hợp trồng trong chậu hoặc thùng trồng rau.",
+      "price": 42000,
+      "image": "https://cdn.shopify.com/s/files/1/0019/9730/8015/products/1_1075x1075.png?v=1628689543",
+      "stock": 35,
+      "unit": "cây",
+      "category": "CÂY GIỐNG VÀ HOA CHẬU",
+      "subCategory": "Cây con rau củ"
+    },
+    {
+      "id": "p159",
+      "name": "Bộ vòi tưới đa chế độ",
+      "description": "Đầu vòi có nhiều chế độ phun, dùng kết hợp với ống nước sân vườn.",
+      "price": 75000,
+      "image": "https://lighttower-supply.com/cdn/shop/collections/cat_Outdoor_Garden_3.webp?v=1773092294&width=3840",
+      "stock": 30,
+      "unit": "bộ",
+      "category": "DỤNG CỤ LÀM VƯỜN",
+      "subCategory": "Dụng cụ tưới"
+    },
+    {
+      "id": "p160",
+      "name": "Cào làm đất mini 5 răng",
+      "description": "Dụng cụ cầm tay hỗ trợ xới và làm tơi đất trong chậu.",
+      "price": 32000,
+      "image": "https://lighttower-supply.com/cdn/shop/collections/cat_Outdoor_Garden_3.webp?v=1773092294&width=3840",
+      "stock": 45,
+      "unit": "cái",
+      "category": "DỤNG CỤ LÀM VƯỜN",
+      "subCategory": "Dụng cụ làm đất"
     }
   ],
   "users": [
@@ -767,6 +1674,78 @@
       "password": "123456asd",
       "role": "user",
       "id": "BcNnQOT2acg"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "📢 Lịch nghỉ lễ Tết Dương Lịch 2027",
+      "content": "Kính chào quý khách, Nông Lâm Garden xin thông báo lịch nghỉ lễ Tết Dương Lịch. Cửa hàng sẽ đóng cửa từ ngày 01/01 đến hết ngày 03/01. Các đơn hàng đặt trong thời gian này sẽ được giao từ ngày 04/01. Chúc quý khách một năm mới an khang thịnh vượng!",
+      "author": "Ban Quản Trị",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2",
+      "title": "🔥 Siêu Sale Cuối Năm: Giảm giá đến 30% toàn bộ Chậu Trồng Cây",
+      "content": "Chào đón năm mới, Nông Lâm Garden tung ra chương trình khuyến mãi cực khủng! Từ hôm nay đến hết 31/12, tất cả các loại chậu nhựa, chậu xi măng và chậu tự dưỡng đều được giảm giá trực tiếp 15% - 30% khi mua tại cửa hàng hoặc qua website. Số lượng có hạn, nhanh tay lên nhé!",
+      "author": "Phòng Kinh Doanh",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "3",
+      "title": "📦 Cập nhật chính sách vận chuyển mới",
+      "content": "Từ ngày 15/12, Nông Lâm Garden chính thức miễn phí vận chuyển cho tất cả các đơn hàng nội thành TP.HCM có giá trị từ 500.000đ trở lên. Đối với các tỉnh thành khác, phí ship sẽ được tính tự động khi bạn thanh toán. Cảm ơn quý khách đã ủng hộ!",
+      "author": "Ban Quản Trị",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "4",
+      "title": "🌱 Hướng dẫn bảo quản Đất sạch và Phân bón khi mưa kéo dài",
+      "content": "Miền Nam đang bước vào mùa mưa. Quý khách vui lòng bảo quản các bao đất sạch và phân bón ở nơi khô ráo, kê cao lên pallet gỗ để tránh ẩm mốc từ nền nhà. Nếu bao phân bị ướt, hãy mở miệng bao để thoát hơi nước, tránh để nấm mốc phát triển.",
+      "author": "Bộ phận Kỹ thuật",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "5",
+      "title": "🏆 Chúc mừng thành viên may mắn nhất tháng 11",
+      "content": "Xin chúc mừng anh Nguyễn Văn Hùng (Quận 7) đã may mắn trúng thưởng phần quà 'Combo Dụng Cụ Làm Vườn Cao Cấp' trong chương trình tri ân khách hàng tháng 11! Phần quà đã được gửi đến anh. Hãy tiếp tục theo dõi và ủng hộ Nông Lâm Garden trong tháng 12 này nhé!",
+      "author": "Admin",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "6",
+      "title": "🌿 Mở bán Giống Hoa Hồng Ngoại nhập khẩu từ Pháp",
+      "content": "Chúng tôi vừa nhập về lô hàng hoa hồng leo Pháp cực đẹp với màu đỏ nhung và mùi thơm quyến rũ. Số lượng chỉ có 50 cây, anh chị em yêu hoa hồng nhanh chân ghé cửa hàng hoặc đặt online ngay hôm nay để chọn được cây khỏe nhất nhé!",
+      "author": "Cửa Hàng",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "7",
+      "title": "⚠️ Cảnh báo: Hiện tượng giả mạo thương hiệu Nông Lâm Garden",
+      "content": "Gần đây có một số trang Facebook giả mạo sử dụng logo và hình ảnh của Nông Lâm Garden để lừa đảo khách hàng chuyển khoản. Quý khách lưu ý, chúng tôi chỉ giao dịch qua duy nhất website này và số hotline chính thức. Vui lòng kiểm tra kỹ thông tin trước khi thanh toán.",
+      "author": "Ban Quản Trị",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "8",
+      "title": "💡 Mẹo nhỏ: Cách nhận biết cây bị úng nước",
+      "content": "Đất luôn ẩm ướt, lá chuyển màu vàng nhạt từ dưới lên, rụng lá hàng loạt là dấu hiệu cây đang bị úng. Hãy ngưng tưới, đặt chậu ở nơi thoáng gió và dùng que tre xới nhẹ lớp đất mặt để rễ được thở. Nếu cần hỗ trợ, hãy bình luận ngay dưới bài viết này!",
+      "author": "Bộ phận Kỹ thuật",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "9",
+      "title": "📸 Cập nhật hình ảnh thực tế tại vườn ươm",
+      "content": "Hôm nay, đội ngũ kỹ thuật đã tiến hành kiểm tra và chăm sóc đợt cây giống mới. Toàn bộ cây hương thảo và dừa cạn đang phát triển rất tốt. Hình ảnh được cập nhật trực tiếp dưới phần bình luận. Cảm ơn mọi người đã luôn tin tưởng chất lượng cây giống của chúng tôi!",
+      "author": "Admin",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "10",
+      "title": "🎉 Khai trương chi nhánh mới tại Quận Tân Bình",
+      "content": "Nông Lâm Garden xin trân trọng thông báo khai trương chi nhánh thứ 3 tại 769 Trường Chinh, Quận Tân Bình. Nhân dịp khai trương, tất cả khách hàng đến mua trực tiếp trong 3 ngày đầu tiên sẽ nhận được voucher giảm giá 10% cho lần mua tiếp theo. Hẹn gặp mọi người!",
+      "author": "Ban Quản Trị",
+      "date": "2026-12-01"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
